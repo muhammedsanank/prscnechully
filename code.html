@@ -1,0 +1,455 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="ml" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>PRSC Nechully | High-Octane Athletic Heritage</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&amp;family=Inter:wght@400;500;600&amp;family=Noto+Sans+Malayalam:wght@400;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#000f22",
+                        "heritage-navy": "#0a2540",
+                        "secondary": "#bb001d",
+                        "surface": "#000f22",
+                        "surface-container": "#0a2540",
+                        "outline": "#74777e",
+                        "tertiary": "#0c0f10",
+                        "vibrant-red": "#ff0000",
+                        "electric-blue": "#0051ff",
+                    },
+                    fontFamily: {
+                        "malayalam": ["Noto Sans Malayalam", "sans-serif"],
+                        "headline": ["Archivo Narrow", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["JetBrains Mono", "monospace"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        /* High-Octane Background */
+        .webgl-background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -2;
+            background: linear-gradient(135deg, #000f22 0%, #0a2540 50%, #000000 100%);
+            overflow: hidden;
+        }
+
+        .webgl-background::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.05) 1px, transparent 0);
+            background-size: 40px 40px;
+            opacity: 0.3;
+        }
+
+        /* Slanted Containers */
+        .slanted-container {
+            clip-path: polygon(0 5%, 100% 0%, 100% 95%, 0% 100%);
+            margin-top: -50px;
+            margin-bottom: -50px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .slanted-container-reverse {
+            clip-path: polygon(0 0, 100% 5%, 100% 100%, 0% 95%);
+            margin-top: -50px;
+            margin-bottom: -50px;
+            position: relative;
+            z-index: 10;
+        }
+
+        /* Athletic Italic Typography */
+        .athletic-font {
+            font-family: 'Archivo Narrow', sans-serif;
+            font-style: italic;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+        }
+
+        /* Prominent Background Decor */
+        .floating-element {
+            position: fixed;
+            pointer-events: none;
+            z-index: -1;
+            opacity: 0.15;
+            color: #bb001d;
+            filter: blur(2px);
+        }
+
+        @keyframes drift {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            50% { transform: translate(20px, -30px) rotate(10deg); }
+            100% { transform: translate(0, 0) rotate(0deg); }
+        }
+
+        .float-1 { animation: drift 12s infinite ease-in-out; top: 10%; left: 5%; }
+        .float-2 { animation: drift 18s infinite ease-in-out reverse; top: 70%; left: 80%; }
+        .float-3 { animation: drift 15s infinite ease-in-out; top: 30%; left: 85%; }
+        .float-4 { animation: drift 20s infinite ease-in-out reverse; top: 85%; left: 10%; }
+
+        /* Reveal Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateX(-50px) skewX(-10deg);
+            transition: all 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateX(0) skewX(0deg);
+        }
+
+        .glass-header {
+            background: rgba(0, 15, 34, 0.9);
+            backdrop-filter: blur(20px);
+            border-bottom: 2px solid #bb001d;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(to right, rgba(0, 15, 34, 0.9), rgba(187, 0, 29, 0.2)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuDSWAuK_cf2cHXVJxGrfa0VYqSyVsOZTW0D7dwhWlf0_qfByh-nl5HsLMQGppPOUOgLOGF0vGvScg2-e6ko9qR274b6NlUb8Ks9-RjjWHf1vAbVjiDod91P0M3L25pW3N_bk69gROkWgUN-MAzxIHSBFIlzt31QxGLStgs_pdvJGI-672gCgUQfYNy2eRs3vOosVL2RR-TQ2wosPD-a2i3cuyuJ8D1Hrp6sbUxaAarfB6Fuhihy8lj_hqUvzUxko0JNKA');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .dynamic-border {
+            position: relative;
+        }
+        .dynamic-border::before {
+            content: '';
+            position: absolute;
+            left: -20px;
+            top: 0;
+            width: 4px;
+            height: 100%;
+            background: #bb001d;
+            transform: skewY(-45deg);
+        }
+
+        .accent-gradient {
+            background: linear-gradient(90deg, #bb001d 0%, #ff0000 100%);
+        }
+
+        .image-tilt {
+            transform: perspective(1000px) rotateY(-10deg) rotateX(5deg);
+            transition: transform 0.5s ease;
+        }
+        .image-tilt:hover {
+            transform: perspective(1000px) rotateY(0deg) rotateX(0deg);
+        }
+    </style>
+</head>
+<body class="bg-primary text-white font-body antialiased overflow-x-hidden">
+<div class="webgl-background"></div>
+<!-- Floating Decor -->
+<div class="floating-element float-1"><span class="material-symbols-outlined text-[15rem]">sports_soccer</span></div>
+<div class="floating-element float-2"><span class="material-symbols-outlined text-[18rem]">near_me</span></div>
+<div class="floating-element float-3"><span class="material-symbols-outlined text-[12rem]">change_history</span></div>
+<div class="floating-element float-4"><span class="material-symbols-outlined text-[10rem]">hexagon</span></div>
+<!-- Header -->
+<header class="glass-header fixed w-full top-0 z-[100] py-4">
+<div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+<div class="flex items-center gap-4">
+<img alt="PRSC Nechully Logo" class="h-12 w-12 object-contain bg-white p-1" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaDyz_dO2OYDb8Jq0Rd4UF1Sh72GbFGgS-EL37t0JpYG2g11EP01g7l8Wt8o0VZ-XKpruEg-7CNgWMqTRP8eUZifz4tDE-h3vAMaTZ-JF5pezRL00HJ-7mk-XlcSVim7QfWnfNQYeUOWv5KcZXE_cUraEyRj0Yq0DNfY9fpfO8RDx_R3bpyRpj_3AgNEXLK9ItoTHyZvY0qhbE9IL5STwackVypNCGAdGt5alIuW_T5lJIVHg1PR7OeHM73bFaMMVtTQ">
+<h1 class="athletic-font text-2xl tracking-tighter text-white">PRSC <span class="text-secondary">NECHULLY</span></h1>
+</div>
+<nav class="hidden md:flex gap-8 text-white font-label text-[12px] uppercase tracking-[0.2em]">
+<a class="hover:text-secondary transition-colors relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-0 after:h-0.5 after:bg-secondary hover:after:w-full after:transition-all" href="#about">History</a>
+<a class="hover:text-secondary transition-colors relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-0 after:h-0.5 after:bg-secondary hover:after:w-full after:transition-all" href="#academy">Academy</a>
+<a class="hover:text-secondary transition-colors relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-0 after:h-0.5 after:bg-secondary hover:after:w-full after:transition-all" href="#ground">Ground</a>
+<a class="hover:text-secondary transition-colors relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-0 after:h-0.5 after:bg-secondary hover:after:w-full after:transition-all" href="#updates">News</a>
+</nav>
+<div class="md:hidden">
+<span class="material-symbols-outlined text-white text-3xl">menu</span>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="hero-gradient min-h-screen flex items-center justify-center text-center px-6 pt-20 relative overflow-hidden">
+<div class="absolute inset-0 bg-black/40"></div>
+<div class="max-w-5xl reveal relative z-10 active">
+<span class="font-label text-secondary text-sm uppercase tracking-[0.6em] mb-4 block font-black bg-white/10 inline-block px-4 py-1">Legacy Since 1967</span>
+<h2 class="athletic-font text-7xl md:text-[10rem] text-white mb-4 leading-[0.8] drop-shadow-2xl font-black">PRSC <span class="text-transparent bg-clip-text bg-gradient-to-b from-white to-secondary">NECHULLY</span></h2>
+<p class="athletic-font text-3xl md:text-5xl text-secondary mb-12 transform -skew-x-12 inline-block bg-white px-6 py-2">"Small town, Big dreams"</p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<a class="accent-gradient text-white athletic-font text-lg px-12 py-5 hover:scale-105 transition-transform" href="#about">Our Story</a>
+<a class="border-4 border-white text-white athletic-font text-lg px-12 py-5 hover:bg-white hover:text-primary transition-all" href="https://www.instagram.com/prsc_nechully" target="_blank">Latest Media</a>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="slanted-container bg-surface-container py-32 px-6" id="about">
+<div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+<div class="reveal active">
+<h3 class="athletic-font text-5xl md:text-6xl mb-8 font-malayalam border-l-8 border-secondary pl-6">ABOUT US</h3>
+<div class="space-y-6">
+<p class="font-malayalam text-2xl leading-relaxed text-white">
+                    1967-ൽ സ്ഥാപിതമായ PRSC നെച്ചുള്ളി, നമ്മുടെ നാടിന്റെ കായിക-സാംസ്കാരിക രംഗത്ത് മായാത്ത വ്യക്തിമുദ്ര പതിപ്പിച്ച ഒരു ക്ലബ്ബാണ്.
+                </p>
+<p class="font-malayalam text-xl leading-relaxed text-white/70">
+                    തലമുറകളായി നെച്ചുള്ളിയുടെ കായിക പ്രതിഭകളെ വളർത്തുന്നതിനും, നാടിന്റെ നന്മയ്ക്കായി ഒത്തൊരുമിച്ച് പ്രവർത്തിക്കുന്നതിലും ഈ പ്രസ്ഥാനം എന്നും മുൻപന്തിയിലുണ്ട്. കേരളത്തിന്റെ പ്രാദേശിക ഫുട്ബോൾ ഭൂപടത്തിൽ തനതായ ഇടം കണ്ടെത്താൻ ഞങ്ങൾക്ക് സാധിച്ചിട്ടുണ്ട്.
+                </p>
+</div>
+<div class="mt-12 grid grid-cols-2 gap-4">
+<div class="bg-primary/50 p-6 border-b-4 border-secondary">
+<span class="block athletic-font text-5xl text-secondary">55+</span>
+<span class="text-xs font-label uppercase tracking-widest text-white/50">Years of Heritage</span>
+</div>
+<div class="bg-primary/50 p-6 border-b-4 border-secondary">
+<span class="block athletic-font text-5xl text-secondary">1000+</span>
+<span class="text-xs font-label uppercase tracking-widest text-white/50">Athletes Trained</span>
+</div>
+</div>
+<div class="mt-8">
+<a class="font-malayalam text-lg text-secondary hover:text-white transition-colors flex items-center gap-2 font-bold italic" href="mailto:prscnechully@gmail.com">
+<span class="material-symbols-outlined text-2xl">rate_review</span> അഭിപ്രായങ്ങൾ അറിയിക്കുക
+                </a>
+</div>
+</div>
+<div class="reveal relative active">
+<div class="absolute -top-10 -right-10 w-full h-full border-4 border-secondary/30 -z-10 transform skew-x-3"></div>
+<div class="bg-primary p-8 shadow-[20px_20px_0px_rgba(187,0,29,1)] transform hover:scale-105 transition-transform duration-500 flex justify-center items-center"><img alt="PRSC Official Emblem" class="w-full h-auto max-w-[300px]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfxHl3rsXM1mRRAcEsybCX_YyeNvaXLvoopMZyXZFk5z28-uTGsxhGv04fWRXPSMJl7U5kWW2MAZSEGAGmbZWDKtGu2f0OIQC6PRFP86UXFdXrNdJocyWRJPpTZQ4zFOqBlBheC-FDIApnLwo4VFLCHayZF7caFthzQdgloUXcuCPxBmE5U24UpSGbB8Yp-sxjv6u1GOUqD0sNXAj7-KoLcJMoPlEwHhOxXj7cr4RCTnIIxU8qhI-mPZkA0fnVA4FT7w"></div>
+</div>
+</div>
+</section>
+<!-- Academy Section -->
+<section class="py-48 px-6 bg-primary relative overflow-hidden" id="academy">
+<div class="absolute top-0 right-0 w-1/3 h-full bg-secondary/5 transform skew-x-12 translate-x-1/2"></div>
+<div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+<div class="reveal md:order-last active">
+<span class="athletic-font text-secondary text-lg mb-4 block">Elite Player Pathway</span>
+<h3 class="athletic-font text-6xl md:text-8xl mb-8 leading-none">
+                PFA FOOTBALL <span class="text-transparent border-b-4 border-secondary" style="-webkit-text-stroke: 1px white;">ACADEMY</span>
+</h3>
+<p class="font-body text-xl text-white/80 leading-relaxed mb-10 border-l-4 border-white/20 pl-6">
+                Our academy is dedicated to nurturing young talent and developing players to an international level. By utilizing modern training methodologies and professional coaching, we aim to set global standards for football excellence and player development in the community.
+            </p>
+<div class="grid sm:grid-cols-2 gap-6 mb-12">
+<div class="flex items-center gap-4 bg-white/5 p-4 transform -skew-x-6 border-r-4 border-secondary">
+<span class="material-symbols-outlined text-secondary text-3xl">verified_user</span>
+<span class="font-label text-[12px] uppercase font-bold">Certified Coaches</span>
+</div>
+<div class="flex items-center gap-4 bg-white/5 p-4 transform -skew-x-6 border-r-4 border-secondary">
+<span class="material-symbols-outlined text-secondary text-3xl">public</span>
+<span class="font-label text-[12px] uppercase font-bold">Global Standards</span>
+</div>
+</div>
+<div class="space-y-6">
+<a class="inline-block accent-gradient px-12 py-5 athletic-font text-xl hover:skew-x-12 transition-transform" href="#feedback">Inquire Enrollment</a>
+<div class="flex items-center gap-4 text-secondary italic font-bold">
+<span class="material-symbols-outlined text-2xl">call</span>
+<span class="athletic-font text-lg tracking-wider">PFA: 8590952245</span>
+</div>
+</div>
+</div>
+<div class="reveal relative md:order-first active">
+<div class="bg-black p-4 image-tilt shadow-[0_0_50px_rgba(0,0,0,0.5)]">
+<img alt="PRC Football Academy" class="w-full h-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxFTBwn7yd9L9Iw_PXtrup8UmzOUKNo-vxgGpk-uhLDeEzIepM7-iivmTHQDA_zfdfE8QpxmNJqUiBTMl_FpPcuOHFU_aCh838uPsapWLhS1nHdUseWLV-GtXgb8adCIYa6bgIH2eWcB0ErYtaCzTuFS7hjTfu8U7WJb2YdV41DXidyWBMZ6NbZxPZJGtx6DQYS7EwqiyXA7JlXeXhLIO90aXEBXq3I_K-asAudhRkmkTo_QtW8mvNQqVaCC-3TgsdNg">
+</div>
+<div class="absolute -bottom-8 -left-8 accent-gradient p-8 transform -skew-x-12">
+<p class="font-label text-xs uppercase mb-1 opacity-80">Academy Status</p>
+<p class="athletic-font text-3xl">ELITE GRADE</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Ground Section -->
+<section class="slanted-container-reverse bg-surface-container py-32 overflow-hidden" id="ground">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid lg:grid-cols-12 gap-16 items-center">
+<div class="lg:col-span-5 reveal active">
+<span class="athletic-font text-secondary text-lg mb-4 block">The Pro Arena</span>
+<h3 class="athletic-font text-5xl md:text-6xl mb-10 border-secondary text-right md:text-left border-t-8 pt-4">OUR GROUND</h3>
+<p class="font-malayalam text-2xl text-white leading-relaxed mb-10">കേരളത്തിൽ അപൂർവമായ സ്വന്തം പ്രൈവറ്റ് ഗ്രൗണ്ടും, ക്ലബ് റൂമും, വോളിബോൾ, ഷട്ടിൽ കോർട്ടുകളും വിപുലമായ ഫുട്ബോൾ ഗ്രൗണ്ടും ഒരുക്കിയുള്ള നമ്മുടെ ക്ലബ്, കായികരംഗത്ത് പുതിയ ചരിത്രമെഴുതുന്നു. അഖില കേരള ടൂർണമെന്റുകളിലൂടെ പുതിയ പ്രതിഭകളെ വാർത്തെടുക്കുന്നതോടൊപ്പം, മണ്ണാർക്കാടിന്റെ ചാരിറ്റി പ്രവർത്തനങ്ങളിലും എന്നും മുൻപന്തിയിലാണ് നമ്മുടെ ക്ലബ്.</p>
+<div class="grid grid-cols-1 gap-4">
+<div class="flex items-center gap-6 p-6 bg-primary transform skew-x-3 border-l-4 border-secondary">
+<span class="material-symbols-outlined text-secondary text-5xl">stadium</span>
+<div>
+<p class="font-label text-xs uppercase text-white/50">Capacity</p>
+<p class="athletic-font text-2xl">Community Hub</p>
+</div>
+</div>
+<div class="flex items-center gap-6 p-6 bg-primary transform skew-x-3 border-l-4 border-secondary">
+<span class="material-symbols-outlined text-secondary text-5xl">sports_soccer</span>
+<div>
+<p class="font-label text-xs uppercase text-white/50">Quality</p>
+<p class="athletic-font text-2xl">Pro Bare Pitch</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7 reveal active">
+<div class="relative p-4 border-2 border-white/20">
+<div class="absolute -top-6 -right-6 athletic-font text-secondary text-9xl opacity-20 pointer-events-none">FIELD</div>
+<div class="overflow-hidden bg-black p-1 shadow-[0_0_100px_rgba(187,0,29,0.2)]">
+<img alt="PRSC Ground" class="w-full h-auto transform hover:scale-110 transition-transform duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVpj-gkH3VEYGkaXkS2hgrQXbP8BBHCDx94nfO6nO9Jneoj6eFsOSeOL1Axw3RUd6ozJZYCKNNYWm7YZbCPbThhqqysvKGauL_lhLqHC3sekvERHNJ22eYImJm0S_MhFuzTcQPb7x_7Lzv3mEriGhp5E20gF-R6aMG301kdo1wQ54lbd_upLG0jSSgQYGTPEbDg6-69NTTPogAqEPOh3EhD0nAX84Sv9oLqsHX0rEhWYeu43pHKPZ0NVFOi_IsGhB_tw">
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Charity Section -->
+<section class="py-48 px-6 bg-primary" id="charity">
+<div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-20 items-center">
+<div class="reveal md:order-last active">
+<h3 class="athletic-font text-5xl md:text-6xl mb-10 border-l-8 border-secondary pl-6">CHARITY INITIATIVES</h3>
+<div class="space-y-6">
+<p class="font-malayalam text-2xl leading-relaxed text-white">
+                    കേരളത്തിലെ അറിയപ്പെടുന്ന ചാരിറ്റി പ്രവർത്തനങ്ങളിലൂടെ മനുഷ്യത്വപരമായ കാഴ്ചപ്പാട് ഞങ്ങൾ എപ്പോഴും ഉയർത്തിപ്പിടിക്കുന്നു.
+                </p>
+<p class="font-malayalam text-xl leading-relaxed text-white/60">
+                    സമൂഹത്തിന് കൈത്താങ്ങാകുക, നാടിന്റെ വികസനത്തിന് പങ്കാളിയാകുക, മാതൃകാപരമായ പ്രവർത്തനങ്ങളിലൂടെ നന്മയുടെ വെളിച്ചം പകരുക എന്നതാണ് ഞങ്ങളുടെ പ്രധാന ലക്ഷ്യം.
+                </p>
+</div>
+<div class="mt-12 bg-white/5 p-8 border-t-4 border-secondary italic">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary text-6xl">volunteer_activism</span>
+<span class="athletic-font text-xl text-white">Community Support &amp; Responsibility</span>
+</div>
+</div>
+</div>
+<div class="reveal md:order-first relative active">
+<div class="bg-white p-2 shadow-[20px_-20px_0px_rgba(10,37,64,1)]">
+<img alt="Charity Recognition" class="w-full h-auto grayscale transition-all duration-700 hover:grayscale-0" src="https://lh3.googleusercontent.com/aida/AP1WRLuYBjkmBovYNWELLwm1jq8zsT3sCB4Ocdl2yA3vdGHRMdKdnUQmeF6a6RYzSMzGFUEO3mWf0vCW-AjYxFENPRxvXenqvwkhnPNfHgwOQ6hk8H_9XICUPegylfCn1bgCfQXMjzegeHZZ2dRgw-pUaxxY8H8kQrtgJQ0XvK24khUmPOPWJgqMlLN0viYhytMoUf0ybfz8cvQvaElUpHuUlgFVWcGn_KrSNJ9zy963Id5NUtgjSCyZT2SyYvo">
+</div>
+<div class="mt-8 accent-gradient p-8 transform skew-x-6">
+<p class="font-malayalam text-xl leading-relaxed font-bold italic">
+                    കോവിഡ് സമയത്ത് ഏറ്റവും കൂടുതൽ പ്രവർത്തനങ്ങൾ നടത്തിയ മികച്ച ക്ലബ്ബിനുള്ള അനുമോദനം അഡ്വ N ഷംസുദ്ദീൻ PRSC ക്ലബ്ബിന് നൽകുന്നു
+                </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Updates Section -->
+<section class="py-32 bg-secondary/10 overflow-hidden" id="updates">
+<div class="max-w-4xl mx-auto px-6 text-center reveal active">
+<h3 class="athletic-font text-6xl md:text-8xl mb-8 tracking-tighter">UPDATES</h3>
+<p class="font-malayalam text-2xl text-white/80 mb-12 italic">
+            ക്ലബ്ബിലെ ഫോട്ടോകളും റീലുകളും വിജയങ്ങളും അടങ്ങിയ ഏറ്റവും പുതിയ വിശേഷങ്ങൾ എല്ലാം അറിയാൻ ഞങ്ങളുടെ ഇൻസ്റ്റാഗ്രാം പേജ് സന്ദർശിക്കുക.
+        </p>
+<a class="group relative inline-flex items-center justify-center bg-white px-16 py-8 athletic-font text-primary text-2xl hover:bg-secondary hover:text-white transition-all transform -skew-x-12" href="https://www.instagram.com/prsc_nechully" target="_blank">
+<span class="relative z-10">Follow Our Journey</span>
+<span class="material-symbols-outlined ml-4 relative z-10 transition-transform group-hover:translate-x-4">trending_flat</span>
+</a>
+</div>
+</section>
+<!-- Location Section -->
+<section class="py-32 px-6 bg-primary" id="location">
+<div class="max-w-7xl mx-auto grid md:grid-cols-12 gap-16 items-center">
+<div class="md:col-span-5 reveal active">
+<h3 class="athletic-font text-6xl mb-10 border-b-8 border-secondary pb-4 inline-block">LOCATION</h3>
+<p class="font-body text-xl text-white/70 mb-10 italic">
+                You can find our headquarters and playground at the heart of Nechully.
+            </p>
+<div class="space-y-8">
+<div class="flex items-start gap-6 bg-white/5 p-8 transform skew-x-2 border-l-8 border-secondary">
+<span class="material-symbols-outlined text-secondary text-5xl">location_on</span>
+<div>
+<p class="font-label text-xs uppercase tracking-widest text-white/50 mb-1">HQ ADDRESS</p>
+<p class="athletic-font text-2xl">PRSC NECHULLY PLAYGROUND</p>
+<p class="font-body text-lg text-white/80 mt-2">Nechully, Palakkad, Kerala<br>678583</p>
+</div>
+</div>
+</div>
+</div>
+<div class="md:col-span-7 reveal active">
+<div class="relative p-2 bg-secondary shadow-[0_0_80px_rgba(187,0,29,0.3)]">
+<div class="h-full min-h-[500px] grayscale brightness-75 hover:grayscale-0 hover:brightness-100 transition-all duration-1000">
+<iframe allowfullscreen="" class="w-full h-full min-h-[500px] border-none" loading="lazy" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.142!2d76.432!3d11.015!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba7d5408b1bd517%3A0x1703dde78b7c62bd!2sPRSC%20Nechully%20Playground!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"></iframe>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-black text-white pt-32 pb-12 px-6 relative z-10 border-t-8 border-secondary">
+<div class="max-w-7xl mx-auto">
+<div class="grid md:grid-cols-4 gap-16 mb-20">
+<div class="md:col-span-1">
+<img alt="PRSC Nechully Logo" class="h-20 w-20 object-contain bg-white p-1 mb-8" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBejjStp490ZViAlT2THyTK85dYiVV2Vty9H_dP5lpd0o0v1r-2ExxxLdzxiiqe5g-Vwbs6n8CS1pAbDPwXb0N3UsGgZxDnEGFolrFeC0PoClUjBvMI7869TgX4_arPTBRVKp_WQidAVw5_KxEFwv1PAE8dantmNc0ZXH_Y2sLSUsAG6Oqnblf4_Lw1cXo5q7KX1RFWbQmxVnjEbRy3VMdXcMOxP_p_Aaxo2CuMRNVIq3djVKotxoIPR5pjEbTIDRiA7g">
+<p class="athletic-font text-3xl mb-4">PRSC NECHULLY</p>
+<p class="text-white/40 text-sm font-body italic">Fostering athletic dominance and community heritage since 1967.</p>
+</div>
+<div class="md:col-span-1">
+<h4 class="athletic-font text-xl mb-8 text-secondary">COMMANDS</h4>
+<ul class="space-y-4 font-label text-[12px] uppercase tracking-widest text-white/60">
+<li class=""><a class="hover:text-secondary transition-colors" href="#about">History</a></li>
+<li class=""><a class="hover:text-secondary transition-colors" href="#academy">Academy</a></li>
+<li class=""><a class="hover:text-secondary transition-colors" href="#ground">Facilities</a></li>
+<li class=""><a class="hover:text-secondary transition-colors" href="https://www.instagram.com/prsc_nechully?igsh=MXduZnJ3ZHlqem12dw==">Media</a></li>
+</ul>
+</div>
+<div class="md:col-span-2">
+<h4 class="athletic-font text-xl mb-8 text-secondary">BASE OF OPERATIONS</h4>
+<div class="grid sm:grid-cols-2 gap-8">
+<div class="space-y-4 italic font-bold">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">phone</span>
+<span class="">+91 9207083445</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">mail</span>
+<span class="">prscnechully@gmail.com</span>
+</div>
+</div>
+<div class="flex items-start gap-3 italic">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+<span class="text-sm">Nechully, Palakkad District,<br>Kerala, India - 678583</span>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-12 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="athletic-font text-sm text-white/20">© 2026 PRSC NECHULLY. NO MERCY. ALL GLORY.</p>
+<div class="flex gap-8 athletic-font text-sm text-white/20">
+<a class="hover:text-secondary transition-colors" href="#">Privacy</a>
+<a class="hover:text-secondary transition-colors" href="#">Terms</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+    
+    window.addEventListener('load', () => {
+        const hero = document.querySelector('section .reveal');
+        if(hero) hero.classList.add('active');
+    });
+</script>
+
+
+</body></html>
